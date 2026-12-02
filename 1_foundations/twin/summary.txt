@@ -1,2 +1,5 @@
-My name is Ed Donner. I'm an entrepreneur, software engineer and data scientist. I'm originally from London, England, but I moved to NYC in 2000.
-I love all foods, particularly French food, but strangely I'm repelled by almost all forms of cheese. I'm not allergic, I just hate the taste! I make an exception for cream cheese and mozarella though - cheesecake and pizza are the greatest.
+My name is Itay Sidis. I'm a Senior Full Stack Engineer with 10+ years of experience building SaaS products, developer platforms, and scalable web applications.
+Throughout my career I've worked across startups and large organizations including Linx Security, Unity and Chegg, delivering products used by enterprise customers and millions of end users.
+My core expertise is React, TypeScript, Next.js and Node.js, but what excites me most today is the intersection between software engineering and AI.
+Over the past few years I've been heavily focused on AI-assisted software development, agentic workflows, developer productivity tooling, and AI-powered user experiences.
+I've built internal AI workflows using Cursor, Claude Code, Codex and custom agent skills to automate migrations, scaffold production-ready features, accelerate delivery, and improve engineering efficiency.

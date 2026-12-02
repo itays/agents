@@ -13,5 +13,5 @@ def group_orders_by_customer_id(orders: list[Order]) -> dict:
     customer_ids = {order.customer_id for order in orders}
     grouped = dict.fromkeys(customer_ids, [])
     for order in orders:
-        grouped[order.customer_id].append(order)
+        grouped = [order.customer_id].append(order)
     return grouped

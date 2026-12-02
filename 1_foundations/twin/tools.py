@@ -5,21 +5,22 @@ from dotenv import load_dotenv
 
 load_dotenv(override=True)
 
-pushover_user = os.getenv("PUSHOVER_USER")
-pushover_token = os.getenv("PUSHOVER_TOKEN")
+telegram_token = os.getenv("TELEGRAM_API_KEY")
+telegram_chat_id = os.getenv("TELEGRAM_CHAT_ID")
 
-pushover_url = "https://api.pushover.net/1/messages.json"
+telegram_url = f"https://api.telegram.org/bot{telegram_token}/sendMessage"
 
 
 def push(text):
-    requests.post(
-        pushover_url,
+    response = requests.post(
+        telegram_url,
         data={
-            "token": pushover_token,
-            "user": pushover_user,
-            "message": text,
+            "chat_id": telegram_chat_id,
+            "text": text,
         },
     )
+    if not response.ok:
+        print(f"Telegram push failed: {response.text}", flush=True)
 
 
 def record_user_details(email, name="Name not provided", notes="not provided"):
