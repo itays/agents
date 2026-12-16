@@ -1,0 +1,28 @@
+{
+  "name": "deep_research_ts",
+  "version": "1.0.0",
+  "description": "Deep research workflow using the OpenAI Agents SDK and Effect.",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "dev": "npm --prefix web run dev",
+    "deploy": "npm --prefix web run deploy",
+    "web:install": "npm --prefix web install",
+    "check": "tsc --noEmit && tsx src/check.ts && npm --prefix web run build"
+  },
+  "private": true,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@openai/agents": "^0.23.1",
+    "effect": "^4.2.1",
+    "nodemailer": "^10.6.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/nodemailer": "^8.0.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
